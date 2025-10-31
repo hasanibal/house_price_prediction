@@ -52,3 +52,6 @@ st.markdown(
     For real-world applications, retrain with actual housing datasets (e.g., Kaggle).
     """
 )
+
+st.write("App made by hasani")
+
